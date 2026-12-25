@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "name": "Dinner rolls",
+      "show": true,
+      "sold_out": false,
+      "description": "Golden tops and soft middles, made to pull apart.",
+      "photo": "/uploads/dinner-rolls.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "English muffins",
+      "show": true,
+      "sold_out": false,
+      "description": "Toasty outside, and made for butter.",
+      "photo": "/uploads/english-muffins.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "Blueberry sourdough",
+      "show": true,
+      "sold_out": false,
+      "description": "Whole berries baked right into the loaf.",
+      "photo": "/uploads/blueberry-sourdough.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "Everything bagels",
+      "show": true,
+      "sold_out": false,
+      "description": "Chewy, seeded and ready to toast.",
+      "photo": "/uploads/bagels.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "Pretzel bites and sticks",
+      "show": true,
+      "sold_out": false,
+      "description": "Salty, soft and made to share.",
+      "photo": "/uploads/pretzels.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "Cinnamon rolls",
+      "show": false,
+      "sold_out": false,
+      "description": "Big swirls and plenty of frosting.",
+      "photo": "/uploads/cinnamon-rolls.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    },
+    {
+      "name": "Pizza dough",
+      "show": false,
+      "sold_out": false,
+      "description": "Your toppings. Our dough. Shown baked, as a serving idea.",
+      "photo": "/uploads/pizza-dough.jpg",
+      "sizes": [],
+      "ingredients": "",
+      "contains": "",
+      "net_weight": ""
+    }
+  ]
+}

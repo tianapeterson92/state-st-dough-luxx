@@ -1,0 +1,57 @@
+# What Sheila sees when she signs in to edit the website.
+media:
+  input: public/uploads
+  output: /uploads
+  categories: [image]
+content:
+  - name: menu
+    label: Menu
+    type: file
+    path: content/menu.json
+    format: json
+    fields:
+      - name: items
+        label: Bakes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: show, label: Show on the website, type: boolean, default: true }
+          - { name: sold_out, label: Sold out, type: boolean, default: false }
+          - { name: description, label: Short description, type: string }
+          - { name: photo, label: Photo, type: image }
+          - name: sizes
+            label: Sizes and prices
+            type: object
+            list: true
+            fields:
+              - { name: size, label: "Size, such as Half dozen", type: string, required: true }
+              - { name: price, label: "Price, such as 8.00", type: string }
+          - { name: ingredients, label: Ingredients, type: text, description: "List them from most to least. Customers can't order this bake online until this and the allergens are filled in." }
+          - { name: contains, label: Allergens, type: string, description: "Such as: wheat, milk, eggs. If there are none, write None." }
+          - { name: net_weight, label: Net weight, type: string }
+  - name: settings
+    label: Orders and page details
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - { name: orders_open, label: Take online orders, type: boolean, default: false }
+      - { name: closed_message, label: Message when orders are off, type: string }
+      - { name: announcement, label: Announcement bar, type: string, description: "Leave empty to hide it." }
+      - { name: days_notice, label: Days of notice you need, type: number }
+      - { name: headline, label: Main headline, type: string, required: true }
+      - { name: intro, label: Line under the headline, type: text }
+      - { name: story_heading, label: Story headline, type: string }
+      - { name: story, label: Your story, type: text }
+      - { name: owner, label: Your name, type: string }
+      - { name: credentials, label: Credentials, type: string }
+      - { name: pickup, label: Pickup details, type: text, description: "Don't put your street address here. Send it when you confirm an order." }
+      - { name: payment, label: How customers can pay, type: string }
+      - { name: email, label: Public email, type: string, required: true }
+      - { name: phone, label: Public phone, type: string }
+      - { name: facebook, label: Facebook page link, type: string }
+      - { name: label_address, label: Address shown on the website's labels, type: string, description: "Anyone can see this. Ask the county if the website labels need it before you fill it in." }
